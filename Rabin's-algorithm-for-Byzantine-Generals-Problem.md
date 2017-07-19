@@ -1,4 +1,4 @@
-# Rabin's algorithm for Byzantine Generals Problem.
+Rabin's algorithm for Byzantine Generals Problem.
 Notes by Sanjeev Arora, Fall 1995 (updated Fall 2005)
 
 https://www.cs.princeton.edu/courses/archive/fall05/cos521/byzantin.pdf
