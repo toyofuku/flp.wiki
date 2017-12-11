@@ -9,7 +9,7 @@ http://nakamotoinstitute.org/formalizing-securing-relationships/
 
 # Abstract
 Smart contracts combine protocols with user interfaces to formalize and secure relationships over computer networks. Objectives and principles for the design of these systems are derived from legal principles, economic theory, and theories of reliable and secure protocols. Similarities and differences between smart contracts and traditional business procedures based on written contracts, controls, and static forms are discussed. By using cryptographic and other security mechanisms, we can secure many algorithmically specifiable relationships from breach by principals, and from eavesdropping or malicious interference by third parties, up to considerations of time, user interface, and completeness of the algorithmic specification. This article discusses protocols with application in important contracting areas, including credit, content rights management, payment systems, and contracts with bearer.
-
+スマートコントラクトはコンピュータネットワーク上での関係を形式化し安全にするためにプロトコルとユーザインタフェースを組み合わせる。こうしたシステムの設計目標と設計原則は、法理、経済理論、信頼できる安全なプロトコルの理論から派生する。書面による契約、コントロール、静的帳票(form)を基本とする伝統的なビジネスのやり方とスマートコントラクトとの類似点と違いについて議論する。暗号などのセキュリティの仕組みを使うことで、アルゴリズムによって明示できる多くの関係を安全にすることができる。契約不履行(breach by principals)や第三者による盗聴や悪意のある干渉を防ぐだけでなく、時間、ユーザインタフェース、アルゴリズム仕様書の完全性までを考慮に入れる。この論考では契約が行われる重要な領域におけるアプリケーションのプロトコルを議論する。信用(credit)、著作権管理(content rights management)、支払いシステム、持参人(bearer)との契約が含まれる。
 
 Contents
 
