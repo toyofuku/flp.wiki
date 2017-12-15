@@ -15,7 +15,7 @@ GHOST(Greedy Heaviest Observed Subtree)プロトコルは、2013年12月Yonatan 
 As described by Sompolinsky and Zohar, GHOST solves the first issue of network security loss by including stale blocks in the calculation of which chain is the "longest"; that is to say, not just the parent and further ancestors of a block, but also the stale descendants of the block's ancestor (in Ethereum jargon, "uncles") are added to the calculation of which block has the largest total proof of work backing it. To solve the second issue of centralization bias, we go beyond the protocol described by Sompolinsky and Zohar, and also provide block rewards to stales: a stale block receives 87.5% of its base reward, and the nephew that includes the stale block receives the remaining 12.5%. Transaction fees, however, are not awarded to uncles.
 
 SompolinskyとZoharが考案したGHOSTでは、ネットワークセキュリティの喪失という第1の問題は「最長チェーン」を決める計算に失効ブロックを含めることで解決している。PoW(proof of work)の合計が最大になるブロックの計算において、あるブロックの親と祖先だけでなく、ブロックの祖先を後継する失効ブロック（Ethereum用語では「叔父(uncle)」）も加えるのだ。
-中央集中という第2の問題を解決するために、SompolinskyとZoharが提唱したプロトコルの範囲を超えて、失効ブロックに対しても報酬を提供する。失効ブロックはその基本報酬の87.5%を受け取り、その失効ブロックを含む甥(nephew)が残りの12.5%を受け取る。しかしながら、トランザクション料金は甥たち(uncles)には払われない。
+中央集中という第2の問題を解決するために、SompolinskyとZoharが提唱したプロトコルの範囲を超えて、失効ブロックに対しても報酬を提供する。失効ブロックはその基本報酬の87.5%を受け取り、その失効ブロックを含む甥(nephew)が残りの12.5%を受け取る。しかしながら、トランザクション料金は叔父たち(uncles)には払われない。
 
 Ethereum implements a simplified version of GHOST which only goes down seven levels. Specifically, it is defined as follows:
 * A block must specify a parent, and it must specify 0 or more uncles
