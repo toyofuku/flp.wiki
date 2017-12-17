@@ -9,7 +9,7 @@ I. 不変規則
 
 101. All players must always abide by all the rules then in effect, in the form in which they are then in effect. The rules in the Initial Set are in effect whenever a game begins. The Initial Set consists of Rules 101-116 (immutable) and 201-213 (mutable).
 
-すべての競技者はその時点で効力のあるすべての規則を、その時点で発効している形で順守しなければならない。この初期規則種にある規則は、競技開始時点ですべて効力をもつ。初期規則集は不変規則101-106と可変規則201-213とからなる。
+すべての競技者はその時点で効力のあるすべての規則を、その時点で発効している形で順守しなければならない。この初期規則種にある規則は、競技開始時点ですべて効力をもつ。初期規則集は不変規則101-116と可変規則201-213とからなる。
 
 *
 102. Initially rules in the 100's are immutable and rules in the 200's are mutable. Rules subsequently enacted or transmuted (that is, changed from immutable to mutable or vice versa) may be immutable or mutable regardless of their numbers, and rules in the Initial Set may be transmuted regardless of their numbers.
@@ -50,7 +50,7 @@ If a rule is repealed and reenacted, it receives the number of the proposal to r
 
 提案された規則には一連番号が付けられる。以後の参照は、この番号によってなされなければならない。この番号は301から始まり、正当に提案された規則変更に、その採択可否とは無関係に順次付けられる。
 
-規則が一度破棄されたのち再度制定された場合、その再裁定の提案に付された番号が新たに付与される。規則が修正または転換された場合、修正または転換の提案に付された番号が新たに付与される。修正が修正または破棄された場合でも、該当する規則には、その修正または破棄の提案に付された番号が新たに付せられる。
+規則が一度破棄されたのち再度制定された場合、その再裁定の提案に付された番号が新たに付与される。規則が修正または転換された場合、修正または転換の提案に付された番号が新たに付与される。修正が修正または破棄された場合でも、該当する規則には、その修正または破棄の提案に付与された番号が新たに付せられる。
 
 *
 109. Rule-changes that transmute immutable rules into mutable rules may be adopted if and only if the vote is unanimous among the eligible voters. Transmutation shall not be implied, but must be stated explicitly in a proposal to take effect.
@@ -60,12 +60,12 @@ If a rule is repealed and reenacted, it receives the number of the proposal to r
 *
 110. In a conflict between a mutable and an immutable rule, the immutable rule takes precedence and the mutable rule shall be entirely void. For the purposes of this rule a proposal to transmute an immutable rule does not "conflict" with that immutable rule.
 
-不変規則のどれかに対して、矛盾するような可変規則（矛盾する不変規則を可変規則に転換するしか、矛盾解決の方法がない）は全面的に無効である。可変規則が不変規則を暗黙のうちに可変規則に転換し、同時に修正してしまうということはない。不変規則を可変規則に転換する規則変更は、該当する転換を明らかに表明している場合にかぎり有効である。
+不変規則のどれかに対して、矛盾するような可変規則（矛盾する不変規則を可変規則へ転換するしか、矛盾解決の方法がない）は全面的に無効である。可変規則が不変規則を暗黙のうちに可変規則に転換し、同時に修正してしまうということはない。不変規則を可変規則に転換する規則変更は、該当する転換を明らかに表明している場合にかぎり有効である。
 
 *
 111. If a rule-change as proposed is unclear, ambiguous, paradoxical, or destructive of play, or if it arguably consists of two or more rule-changes compounded or is an amendment that makes no difference, or if it is otherwise of questionable value, then the other players may suggest amendments or argue against the proposal before the vote. A reasonable time must be allowed for this debate. The proponent decides the final form in which the proposal is to be voted on and, unless the Judge has been asked to do so, also decides the time to end debate and vote.
 
-提案された規則変更が不明瞭、曖昧、逆説的、あるいは競技に対して破壊的である場合、または、ある競技者がその規則変更を二つ以上の規則変更からなる、あるいはなんの変化ももたらさない修正であると考えた場合、またはなんらかの意味で疑問ありと考えた場合には、投票前に他競技者は提案された規則変更に対して、審議したり、修正案を示唆したりすることができる。この議論に対しては十分な時間が与えられなければならない。しかし、提案者は投票の対象となる最終的な提案の形を決め、かつ審議を打ちきって投票を開始する時刻を決める権利をもつ。提案に対する最終的な否定は、反対票を投ずることだけである。
+提案された規則変更が不明瞭、曖昧、逆説的、あるいは競技に対して破壊的である場合、または、ある競技者がその規則変更を二つ以上の規則変更からなる、あるいはなんの変化ももたらさない修正であると考えた場合、またはなんらかの意味で疑問ありと考えた場合には、投票前に他競技者は提案された規則変更案に対して、審議したり、修正案を示唆したりすることができる。この議論に対しては十分な時間が与えられなければならない。しかし、提案者は投票の対象となる最終的な提案の形を決め、かつ審議を打ちきって投票を開始する時刻を決める権利をもつ。提案に対する最終的な否定は、反対票を投ずることだけである。
 
 *
 112. The state of affairs that constitutes winning may not be altered from achieving n points to any other state of affairs. The magnitude of n and the means of earning points may be changed, and rules that establish a winner when play cannot continue may be enacted and (while they are mutable) be amended or repealed.
@@ -90,7 +90,7 @@ If a rule is repealed and reenacted, it receives the number of the proposal to r
 *
 116. Whatever is not prohibited or regulated by a rule is permitted and unregulated, with the sole exception of changing the rules, which is permitted only when a rule or set of rules explicitly or implicitly permits it.
 
-規則変更の採択は、規則または規則の集合がそれを許容しているときにのみ許容される。その判定ができないとき、規則によって明らかに禁止または規則されていないものは許容されていると見なす。（これは「明らかに許容されているもの以外は禁止する」と反対の立場である。）
+規則変更の採択は、規則または規則の集合がそれを許容しているときにのみ許容される。その判定ができないとき、規則によって明らかに禁止または規制されていないものは許容されていると見なす。（これは「明らかに許容されているもの以外は禁止する」と反対の立場である。）
 
 
 *
@@ -99,7 +99,7 @@ II. 可変規則
 
 201. Players shall alternate in clockwise order, taking one whole turn apiece. Turns may not be skipped or passed, and parts of turns may not be omitted. All players begin with zero points.
 
-競技者は時計周りに手番がめぐってくる。手番を飛びこしたり、パスしたりすることはできない。また手番の中で行うべきことを、一部省略することもできない。競技者は全員持ち点0かr出発する。
+競技者は時計回りに手番がめぐってくる。手番を飛びこしたり、パスしたりすることはできない。また手番の中で行うべきことを、一部省略することもできない。競技者は全員持ち点0から出発する。
 
 In mail and computer games, players shall alternate in alphabetical order by surname.
 
